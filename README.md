@@ -1,8 +1,8 @@
 # 🛍️ Premium Store – Modern E-Commerce Website
 
-\<p align="center">   \<strong>A Modern, Stylish & Responsive Online Shopping Experience\</strong> \</p>
+   A Modern, Stylish & Responsive Online Shopping Experience
 
-\<p align="center">   A front-end e-commerce website designed to provide users with a smooth, interactive, and user-friendly online shopping experience. \</p>
+   A front-end e-commerce website designed to provide users with a smooth, interactive, and user-friendly online shopping experience. 
 
 ---
 
@@ -128,6 +128,6 @@ It also provides hands-on experience with DOM manipulation, JavaScript events, b
 
 ---
 
-\<p align="center">   ⭐ If you like this project, consider giving it a star! \</p>
+ ⭐ If you like this project, consider giving it a star
 
-\<p align="center">   Made with ❤️ by Shivam Agrahari \</p>
+   Made with ❤️ by Shivam Agrahari 
